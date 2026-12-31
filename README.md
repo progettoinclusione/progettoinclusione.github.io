@@ -1,6 +1,6 @@
-# Progetto Inclusività
+# Progetto Inclusione
 
-Catalogo online: https://inclusivita.github.io · Licenza: [CC BY-ND 4.0](LICENSE)
+Catalogo online: https://progettoinclusione.github.io · Licenza: [CC BY-ND 4.0](LICENSE)
 
 Raccolta di guide divulgative e operative gratuite in italiano standard neutro rispetto al genere, curate da **Luca Triferò**. Ogni guida è costruita a partire da fonti primarie verificabili (letteratura peer-reviewed, linee guida cliniche, enti istituzionali e normativa italiana vigente) ed è disponibile in cinque formati generati dallo stesso file sorgente Markdown:
 
@@ -103,4 +103,4 @@ Queste guide sono un’iniziativa personale e indipendente di divulgazione curat
 
 I contenuti hanno scopo esclusivamente divulgativo e organizzativo e non costituiscono consulenza medica, psicologica, legale o sindacale: pur redatti con cura, possono contenere imprecisioni o informazioni non più aggiornate e non sostituiscono la verifica sulle fonti ufficiali né il confronto con le figure professionali competenti (medici, specialisti, medico competente, RLS/RLST, consulenti o patronati).
 
-Nei limiti consentiti dalla legge e in conformità alla sezione 5 della licenza **Creative Commons Attribuzione, Non opere derivate 4.0 Internazionale (CC BY-ND 4.0)** (`https://creativecommons.org/licenses/by-nd/4.0/deed.it`), i materiali sono forniti «così com’è», senza garanzie di completezza, esattezza assoluta o idoneità a uno scopo specifico; ogni scelta resta sotto l’esclusiva responsabilità di chi la adotta. La citazione di enti, istituzioni e studi ha esclusivo fine bibliografico e non implica alcuna affiliazione, approvazione o patrocinio. Segnalazioni motivate di errori o aggiornamenti sono benvenute tramite *Issues* su questo repository (`https://github.com/inclusivita/inclusivita.github.io`).
+Nei limiti consentiti dalla legge e in conformità alla sezione 5 della licenza **Creative Commons Attribuzione, Non opere derivate 4.0 Internazionale (CC BY-ND 4.0)** (`https://creativecommons.org/licenses/by-nd/4.0/deed.it`), i materiali sono forniti «così com’è», senza garanzie di completezza, esattezza assoluta o idoneità a uno scopo specifico; ogni scelta resta sotto l’esclusiva responsabilità di chi la adotta. La citazione di enti, istituzioni e studi ha esclusivo fine bibliografico e non implica alcuna affiliazione, approvazione o patrocinio. Segnalazioni motivate di errori o aggiornamenti sono benvenute tramite *Issues* su questo repository (`https://github.com/progettoinclusione/progettoinclusione.github.io`).

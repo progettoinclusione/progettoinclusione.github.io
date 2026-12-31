@@ -179,7 +179,7 @@ Questa guida è un’iniziativa personale e indipendente di divulgazione curata 
 
 Nei limiti consentiti dalla legge e in conformità alla sezione 5 della licenza **Creative Commons Attribuzione, Non opere derivate 4.0 Internazionale (CC BY-ND 4.0)** ([creativecommons.org/licenses/by-nd/4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.it)), la guida è fornita «così com’è», senza garanzie di completezza, esattezza assoluta o idoneità a uno scopo specifico; ogni scelta resta sotto l’esclusiva responsabilità di chi la adotta.
 
-La citazione di enti, associazioni e studi ha esclusivo fine bibliografico e non implica alcuna affiliazione, approvazione o patrocinio. Segnalazioni motivate di errori o aggiornamenti sono benvenute tramite il repository pubblico del progetto: [github.com/inclusivita/inclusivita.github.io](https://github.com/inclusivita/inclusivita.github.io).
+La citazione di enti, associazioni e studi ha esclusivo fine bibliografico e non implica alcuna affiliazione, approvazione o patrocinio. Segnalazioni motivate di errori o aggiornamenti sono benvenute tramite il repository pubblico del progetto: [github.com/progettoinclusione/progettoinclusione.github.io](https://github.com/progettoinclusione/progettoinclusione.github.io).
 
 ### Fonti italiane
 
