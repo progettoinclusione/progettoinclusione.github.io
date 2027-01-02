@@ -1507,7 +1507,7 @@ def render_toc_page(
         '</div>'
         '<div class="toc-colophon">'
         f'<p><strong>Progetto Inclusione</strong> · A cura di Luca Triferò · Versione {html.escape(version)}</p>'
-        '<p>Licenza CC BY-ND 4.0 · <a href="https://creativecommons.org/licenses/by-nd/4.0/deed.it">creativecommons.org/licenses/by-nd/4.0</a></p>'
+        '<p>Licenza CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it">creativecommons.org/licenses/by-sa/4.0</a></p>'
         '</div>'
         '</section>'
     )
@@ -2023,7 +2023,7 @@ def _strip_md_inline(text: str) -> str:
 
 
 def _build_xmp_metadata(title: str, author: str, description: str, xmp_date: str) -> bytes:
-    rights = "Creative Commons Attribuzione, Non opere derivate 4.0 Internazionale (CC BY-ND 4.0)"
+    rights = "Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0)"
     date_tags = ""
     if xmp_date:
         date_tags = (
@@ -2296,7 +2296,7 @@ def enhance_pdf_accessibility(
     clean_subtitle = _strip_md_inline(subtitle)
     assert "*" not in clean_subtitle, f"{pdf_path.name}: leftover * in metadata subtitle: {clean_subtitle!r}"
     author = "Luca Triferò"
-    keywords = f"Progetto Inclusione, guida divulgativa, versione {version}, CC BY-ND 4.0"
+    keywords = f"Progetto Inclusione, guida divulgativa, versione {version}, CC BY-SA 4.0"
 
     sec_map = {f"sec-{idx:02d}": f"Vai a {idx:02d}. {label}" for idx, label in toc_items}
 
